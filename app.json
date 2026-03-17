@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "hmsv1-win-crash",
+    "slug": "hmsv1-win-crash",
+    "version": "1.0.0",
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "buildReactNativeFromSource": true,
+          "useHermesV1": true
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.thanaen.hmsv1wincrash"
+    }
+  }
+}
